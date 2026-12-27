@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ro">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Securitate Cibernetică – Măsuri de protecție</title>
+  <link id="stil-pagina" rel="stylesheet" href="css/stil1.css">
+</head>
+
+<body>
+  <div id="antet">
+    <h1>Măsuri de Protecție și Protocoale de Securitate</h1>
+    <p>Cum îți poți securiza conturile, rețeaua de acasă și fișierele importante prin obiceiuri simple.</p>
+    <button type="button" onclick="schimbaStil()">Schimbă tema</button>
+    <button type="button" onclick="schimbaFundal()">Schimbă fundalul</button>
+  </div>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Acasă</a></li>
+      <li><a href="pagina1.html">Amenințări cibernetice</a></li>
+      <!-- clasa activ evidentiaza pagina curenta -->
+      <li><a href="pagina2.html" class="activ">Măsuri de protecție</a></li>
+      <li><a href="pagina3.html">Catalog unelte CyberSec</a></li>
+    </ul>
+  </nav>
+
+  <div id="main">
+    <h2>Principiile de bază ale apărării digitale</h2>
+    <p>
+      Protecția datelor personale nu necesită echipamente scumpe, ci mai ales <b>consecvență</b> și câteva
+      măsuri aplicate corect. Principiul cel mai important este <em>apărarea în profunzime</em>: dacă o
+      parolă ajunge să fie compromisă, un al doilea strat de securitate (cum ar fi autentificarea în doi pași)
+      împiedică accesul atacatorului.
+    </p>
+
+    <img src="img/protectie.png" alt="Ilustrație cu măsuri de protecție cibernetică" width="420">
+
+    <h2>Comparație între metodele de protecție</h2>
+    <p>
+      Tabelul de mai jos prezintă cele mai eficiente metode și protocoale de protecție, grupate pe trei zone
+      esențiale: conturi, rețea și date. <em>(Fă clic pe tabel pentru a testa adăugarea de paragrafe cu JavaScript.)</em>
+    </p>
+
+    <!-- id folosit in JS pentru evenimentul click care adauga paragrafe inainte si dupa tabel -->
+    <table id="tabel-protectie">
+      <caption>Principalele metode și protocoale de securitate cibernetică</caption>
+      <tr>
+        <th>Categorie</th>
+        <th>Măsură / Protocol</th>
+        <th>Rol principal</th>
+        <th>Nivel de dificultate</th>
+      </tr>
+      <tr>
+        <!-- rowspan="2" uneste celula pe doua randuri -->
+        <td rowspan="2"><b>Acces &amp; Conturi</b></td>
+        <td>Autentificare 2FA</td>
+        <td>Cere un cod suplimentar sau o cheie hardware pe lângă parolă</td>
+        <td>Ușor</td>
+      </tr>
+      <tr>
+        <td>Manager de parole</td>
+        <td>Generează și păstrează parole unice, lungi și criptate</td>
+        <td>Ușor</td>
+      </tr>
+      <tr>
+        <td rowspan="2"><b>Rețea</b></td>
+        <td>HTTPS / TLS</td>
+        <td>Criptează traficul dintre browser și site-urile vizitate</td>
+        <td>Automat</td>
+      </tr>
+      <tr>
+        <td>VPN și Firewall</td>
+        <td>Ascunde traficul pe rețele Wi-Fi publice și blochează conexiuni suspecte</td>
+        <td>Mediu</td>
+      </tr>
+      <tr>
+        <td rowspan="2"><b>Date</b></td>
+        <td>Backup offline (regula 3-2-1)</td>
+        <td>Permite recuperarea fișierelor după un atac ransomware sau o defecțiune</td>
+        <td>Ușor</td>
+      </tr>
+      <tr>
+        <td>Criptare disc (BitLocker / FileVault)</td>
+        <td>Protejează datele de pe laptop în caz de pierdere sau furt</td>
+        <td>Mediu</td>
+      </tr>
+    </table>
+
+    <h3>De ce contează autentificarea în doi pași (2FA)?</h3>
+    <p>
+      Chiar dacă cineva îți află parola dintr-o breșă de date, <b>autentificarea în doi pași</b> blochează
+      conectarea fără confirmarea de pe telefon sau fără cheia hardware. Este una dintre cele mai eficiente
+      măsuri împotriva furtului de conturi.
+    </p>
+
+    <h3>Securitatea rețelei de acasă</h3>
+    <p>
+      Pentru routerul Wi-Fi de acasă este recomandată folosirea criptării <u>WPA2 sau WPA3</u>, schimbarea
+      parolei implicite de administrare și actualizarea periodică a firmware-ului.
+    </p>
+
+    <!-- clasa foto-proprie este folosita in JS pentru efectul alb-negru la mouseover -->
+    <img src="img/foto-proprie-2.jpg" alt="Fotografie proprie – echipament de rețea / stocare" class="foto-proprie" width="420">
+
+    <p><a href="../index.html">Înapoi la pagina de laboratoare</a></p>
+  </div>
+
+  <!-- scriptul sta la finalul body ca elementele HTML sa fie deja incarcate -->
+  <script src="js/scripturi.js"></script>
+</body>
+
+</html>
