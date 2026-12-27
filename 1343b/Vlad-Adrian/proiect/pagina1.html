@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ro">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Securitate Cibernetică – Amenințări cibernetice</title>
+  <link id="stil-pagina" rel="stylesheet" href="css/stil1.css">
+</head>
+
+<body>
+  <div id="antet">
+    <h1>Amenințări Cibernetice Frecvente</h1>
+    <p>Cum acționează cele mai răspândite atacuri online și ce semnale de alarmă trebuie să urmărești.</p>
+    <button type="button" onclick="schimbaStil()">Schimbă tema</button>
+    <button type="button" onclick="schimbaFundal()">Schimbă fundalul</button>
+  </div>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Acasă</a></li>
+      <!-- clasa activ evidentiaza pagina curenta -->
+      <li><a href="pagina1.html" class="activ">Amenințări cibernetice</a></li>
+      <li><a href="pagina2.html">Măsuri de protecție</a></li>
+      <li><a href="pagina3.html">Catalog unelte CyberSec</a></li>
+    </ul>
+  </nav>
+
+  <div id="main">
+    <h2>Ce sunt amenințările cibernetice?</h2>
+    <p>
+      O <b>amenințare cibernetică</b> reprezintă orice tentativă de a accesa fără permisiune, de a fura,
+      modifica sau bloca datele și dispozitivele unui utilizator. În prezent, atacatorii nu vizează doar
+      companii mari sau instituții, ci și utilizatori obișnuiți, folosind mesaje false, aplicații
+      compromise sau rețele Wi-Fi nesecurizate.
+    </p>
+
+    <img src="img/atacuri.png" alt="Ilustrație cu principalele amenințări cibernetice" width="420">
+
+    <h2>Tipuri principale de atacuri</h2>
+    <p>
+      Majoritatea incidentelor de securitate pornesc de la câteva metode clasice, ușor de recunoscut
+      dacă știi la ce să fii atent:
+    </p>
+
+    <ul>
+      <li><b>Phishing:</b> e-mailuri sau SMS-uri care imită bănci, curieri sau rețele sociale pentru a fura parole și date de card.</li>
+      <li><b>Ransomware:</b> programe malițioase care criptează fișierele de pe calculator și cer o răscumpărare pentru deblocare.</li>
+      <li><b>Inginerie socială:</b> manipularea psihologică a victimei (de exemplu, apeluri telefonice urgente de la „suport tehnic”) pentru a obține coduri de acces.</li>
+      <li><b>Atacuri DDoS:</b> supraîncărcarea unui site sau server cu milioane de cereri false, făcându-l indisponibil.</li>
+      <li><b>Malware și Spyware:</b> programe ascunse în fișiere piratate sau atașamente, care monitorizează tastele apăsate sau fură date salvate în browser.</li>
+    </ul>
+
+    <h3>Cum recunoști un atac de phishing?</h3>
+    <p>
+      De cele mai multe ori, un mesaj de <em>phishing</em> creează un sentiment fals de urgență („contul tău va fi
+      blocat în 2 ore”), conține o adresă de expeditor suspectă și trimite către un link asemănător cu cel oficial,
+      dar cu mici diferențe de scriere. Înainte de a introduce o parolă, verifică întotdeauna adresa din bara
+      browserului.
+    </p>
+
+    <h3>Riscurile dispozitivelor neactualizate</h3>
+    <p>
+      Sistemele de operare, browserele și aplicațiile vechi pot conține <u>vulnerabilități cunoscute</u> pe care
+      atacatorii le exploatează automat. Păstrarea dispozitivului actualizat și evitarea programelor din surse
+      nesigure reduc drastic șansele unei infectări.
+    </p>
+
+    <!-- clasa foto-proprie este folosita in JS pentru efectul alb-negru la mouseover -->
+    <img src="img/foto-proprie-1.jpg" alt="Fotografie proprie – stația de lucru și verificarea securității" class="foto-proprie" width="420">
+
+    <p><a href="../index.html">Înapoi la pagina de laboratoare</a></p>
+  </div>
+
+  <!-- scriptul sta la finalul body ca elementele HTML sa fie deja incarcate -->
+  <script src="js/scripturi.js"></script>
+</body>
+
+</html>
