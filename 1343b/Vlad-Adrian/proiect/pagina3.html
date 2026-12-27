@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ro">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Securitate Cibernetică – Catalog unelte CyberSec</title>
+  <link id="stil-pagina" rel="stylesheet" href="css/stil1.css">
+</head>
+
+<body>
+  <div id="antet">
+    <h1>Catalog Unelte și Licențe CyberSec</h1>
+    <p>Autentifică-te pentru a vizualiza și gestiona lista de echipamente, licențe și resurse de securitate.</p>
+    <button type="button" onclick="schimbaStil()">Schimbă tema</button>
+    <button type="button" onclick="schimbaFundal()">Schimbă fundalul</button>
+  </div>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Acasă</a></li>
+      <li><a href="pagina1.html">Amenințări cibernetice</a></li>
+      <li><a href="pagina2.html">Măsuri de protecție</a></li>
+      <!-- clasa activ evidentiaza pagina curenta -->
+      <li><a href="pagina3.html" class="activ">Catalog unelte CyberSec</a></li>
+    </ul>
+  </nav>
+
+  <div id="main">
+    <h2>Autentificare</h2>
+    <div id="zona-auth">
+      <!-- return false opreste reincarcarea paginii la trimitere -->
+      <form onsubmit="return false">
+        <label for="auth-user">Nume utilizator:</label>
+        <input id="auth-user" type="text" placeholder="Nume utilizator">
+
+        <label for="auth-pass">Parolă:</label>
+        <input id="auth-pass" type="password" placeholder="Parolă">
+
+        <button type="button" onclick="inregistrare()">Înregistrare</button>
+        <button type="button" onclick="autentificare()">Autentificare</button>
+      </form>
+      <!-- aici apar mesajele de bun venit sau eroare (fara alert) -->
+      <p id="mesaj-auth"></p>
+    </div>
+
+    <!-- ascuns initial; devine vizibil din JS doar dupa autentificare -->
+    <div id="zona-aplicatie" style="display: none;">
+      <h2>Gestiune catalog unelte și licențe</h2>
+      <p>
+        <button type="button" onclick="incarcaDeLaServer()">Reîncarcă de pe server</button>
+        <button type="button" onclick="deconectare()">Deconectare</button>
+      </p>
+      <p id="stare-date"></p>
+
+      <h3>Adaugă sau modifică o înregistrare</h3>
+      <form onsubmit="return salveazaProdus()">
+        <label for="prod-nume">Nume:</label>
+        <input id="prod-nume" type="text" placeholder="Ex: YubiKey 5 NFC">
+
+        <label for="prod-categorie">Categorie:</label>
+        <input id="prod-categorie" type="text" placeholder="Ex: Hardware 2FA">
+
+        <label for="prod-nivel">Nivel:</label>
+        <input id="prod-nivel" type="text" placeholder="Ex: Esențial">
+
+        <label for="prod-pret">Preț (lei):</label>
+        <input id="prod-pret" type="text" placeholder="Ex: 249.99">
+
+        <button id="btn-salveaza" type="submit">Adaugă</button>
+        <!-- vizibil doar in timpul unei modificari (ca in Lab 10) -->
+        <button id="btn-anuleaza" type="button" onclick="anuleazaModificare()" style="display: none;">Anulează</button>
+      </form>
+      <!-- mesajele de eroare la validare apar langa formular -->
+      <p id="mesaj-eroare"></p>
+
+      <!-- tabelul este populat si redesenat din JS -->
+      <table id="tabel-produse"></table>
+    </div>
+
+    <p><a href="../index.html">Înapoi la pagina de laboratoare</a></p>
+  </div>
+
+  <!-- scriptul sta la finalul body ca elementele HTML sa fie deja incarcate -->
+  <script src="js/scripturi.js"></script>
+</body>
+
+</html>
