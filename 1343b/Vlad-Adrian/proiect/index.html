@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ro">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Securitate Cibernetică – Acasă</title>
+  <!-- id folosit de JS pentru a schimba intre stil1.css si stil2.css -->
+  <link id="stil-pagina" rel="stylesheet" href="css/stil1.css">
+</head>
+
+<body>
+  <div id="antet">
+    <h1>Securitate Cibernetică pe Înțelesul Tuturor</h1>
+    <p>Bine ai venit! Descoperă principalele amenințări online și cum îți poți proteja datele personale.</p>
+    <button type="button" onclick="schimbaStil()">Schimbă tema</button>
+    <button type="button" onclick="schimbaFundal()">Schimbă fundalul</button>
+  </div>
+
+  <nav>
+    <ul>
+      <!-- clasa activ evidentiaza pagina curenta -->
+      <li><a href="index.html" class="activ">Acasă</a></li>
+      <li><a href="pagina1.html">Amenințări cibernetice</a></li>
+      <li><a href="pagina2.html">Măsuri de protecție</a></li>
+      <li><a href="pagina3.html">Catalog unelte CyberSec</a></li>
+    </ul>
+  </nav>
+
+  <div id="main">
+    <img src="img/logo.png" alt="Logo Securitate Cibernetică" class="logo" width="120">
+
+    <h2>Despre acest site</h2>
+    <p>
+      Acest site își propune să prezinte, într-un mod clar și accesibil, conceptele de bază ale
+      <b>securității cibernetice</b> pentru utilizatorii obișnuiți de internet. Fie că folosim
+      telefonul, laptopul sau rețelele Wi-Fi publice, datele noastre personale sunt expuse zilnic
+      la diverse riscuri digitale.
+    </p>
+    <p>
+      În paginile site-ului vei găsi o prezentare a celor mai frecvente <em>amenințări cibernetice</em>,
+      un ghid comparativ cu <em>măsuri concrete de protecție</em> și o mică aplicație interactivă
+      în care poți gestiona propriul catalog de unelte și licențe de securitate.
+    </p>
+
+    <!-- clasa animata este animata din CSS cu @keyframes (4 pasi, 25% latime) -->
+    <div>
+      <img src="img/animata.png" alt="Imagine animată securitate cibernetică" class="animata">
+    </div>
+
+    <h2>Resurse utile despre securitate cibernetică</h2>
+    <ul>
+      <li>
+        <a href="https://dnsc.ro/" target="_blank">DNSC – Directoratul Național de Securitate Cibernetică</a>
+      </li>
+      <li>
+        <a href="https://owasp.org/" target="_blank">OWASP Foundation – Ghiduri de securitate web</a>
+      </li>
+      <li>
+        <a href="https://haveibeenpwned.com/" target="_blank">Have I Been Pwned – Verificare breșe de date</a>
+      </li>
+    </ul>
+
+    <p><a href="../index.html">Înapoi la pagina de laboratoare</a></p>
+  </div>
+
+  <footer>
+    Copyright FSA gr. 1343B 2026–2027 – Vlad Adrian
+  </footer>
+
+  <!-- scriptul sta la finalul body ca elementele HTML sa fie deja incarcate -->
+  <script src="js/scripturi.js"></script>
+</body>
+
+</html>
