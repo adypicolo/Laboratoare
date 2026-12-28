@@ -70,14 +70,16 @@ input {
 
 /* meniu orizontal cu linkuri ca butoane, :hover si .activ */
 nav ul {
-  list-style-type: none; /* scoate bulinele listei */
+  list-style-type: none;
+  /* scoate bulinele listei */
   margin: 0;
   padding: 0;
   text-align: center;
 }
 
 nav li {
-  display: inline-block; /* aseaza elementele pe orizontala */
+  display: inline-block;
+  /* aseaza elementele pe orizontala */
   margin: 4px 6px;
 }
 
@@ -101,35 +103,59 @@ nav a.activ {
   border: 2px solid #FFFFFF;
 }
 
-/* meniu orizontal cu linkuri ca butoane, :hover si .activ */
-nav ul {
-  list-style-type: none; /* scoate bulinele listei */
-  margin: 0;
-  padding: 0;
-  text-align: center;
+/* Imagini: chenar 5px in Culoarea 2 */
+img {
+  border: 5px solid #EBF7E3;
+  margin: 10px 0;
 }
 
-nav li {
-  display: inline-block; /* aseaza elementele pe orizontala */
-  margin: 4px 6px;
+/* Imagine animata: 25% latime, 4 pasi dus-intors (1 pas/secunda = 8s total) */
+.animata {
+  display: block;
+  width: 25%;
+  position: relative;
+  animation: oscilatie 8s steps(1, end) infinite;
 }
 
-nav a {
-  display: inline-block;
+/* 75% este pozitia maxima (100% - 25% latimea imaginii) */
+@keyframes oscilatie {
+  0%    { left: 0%; }
+  12.5% { left: 18.75%; }
+  25%   { left: 37.5%; }
+  37.5% { left: 56.25%; }
+  50%   { left: 75%; }
+  62.5% { left: 56.25%; }
+  75%   { left: 37.5%; }
+  87.5% { left: 18.75%; }
+  100%  { left: 0%; }
+}
+
+/* Tabele: latime 80%, centrat, chenare contopite, randuri alternante */
+table {
+  width: 80%;
+  margin: 20px auto;
+  border-collapse: collapse;
+  background-color: #FFFFFF;
+  color: #162B0A;
+}
+
+caption {
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #1F3D0D;
+}
+
+th, td {
+  border: 1px solid #375F1B;
+  padding: 8px 10px;
+  text-align: left;
+}
+
+th {
   background-color: #66B032;
   color: #FFFFFF;
-  text-decoration: none;
-  padding: 8px 16px;
-  border-radius: 5px;
-  font-weight: bold;
 }
 
-nav a:hover {
-  background-color: #375F1B;
-}
-
-/* evidentiaza linkul paginii curente */
-nav a.activ {
-  background-color: #1F3D0D;
-  border: 2px solid #FFFFFF;
+tr:nth-child(even) {
+  background-color: #EBF7E3;
 }
