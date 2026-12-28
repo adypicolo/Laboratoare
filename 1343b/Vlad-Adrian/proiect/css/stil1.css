@@ -1,0 +1,69 @@
+/* Schema Verde - Varianta V1 (Partea 1: structura, culori si formulare) */
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #EBF7E3;
+  color: #162B0A;
+}
+
+/* Culoarea 1: antet */
+#antet {
+  background-color: #66B032;
+  color: #FFFFFF;
+  padding: 20px;
+  text-align: center;
+}
+
+#antet h1 {
+  margin: 0 0 10px 0;
+}
+
+/* Culoarea 2: meniu */
+nav {
+  background-color: #EBF7E3;
+  padding: 10px 20px;
+}
+
+/* Culoarea 3: continut principal */
+#main {
+  background-color: #9BD770;
+  color: #162B0A;
+  padding: 20px 30px;
+}
+
+#main h2,
+#main h3 {
+  color: #1F3D0D;
+}
+
+/* Culoarea 4: footer */
+footer {
+  background-color: #375F1B;
+  color: #FFFFFF;
+  text-align: center;
+  padding: 14px;
+}
+
+/* Butoane si campuri de formular */
+button {
+  background-color: #375F1B;
+  color: #FFFFFF;
+  border: 1px solid #1F3D0D;
+  border-radius: 5px;
+  padding: 8px 14px;
+  margin: 4px;
+  font-size: 14px;
+}
+
+button:hover {
+  background-color: #1F3D0D;
+}
+
+input {
+  padding: 6px 8px;
+  margin: 4px 8px 4px 2px;
+  border: 1px solid #375F1B;
+  border-radius: 4px;
+}
