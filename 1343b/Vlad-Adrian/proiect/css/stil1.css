@@ -1,4 +1,4 @@
-/* Schema Verde - Varianta V1 (Partea 1: structura, culori si formulare) */
+/* Schema Verde - Varianta V1  */
 
 body {
   font-family: Arial, sans-serif;
@@ -66,4 +66,70 @@ input {
   margin: 4px 8px 4px 2px;
   border: 1px solid #375F1B;
   border-radius: 4px;
+}
+
+/* meniu orizontal cu linkuri ca butoane, :hover si .activ */
+nav ul {
+  list-style-type: none; /* scoate bulinele listei */
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+nav li {
+  display: inline-block; /* aseaza elementele pe orizontala */
+  margin: 4px 6px;
+}
+
+nav a {
+  display: inline-block;
+  background-color: #66B032;
+  color: #FFFFFF;
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  background-color: #375F1B;
+}
+
+/* evidentiaza linkul paginii curente */
+nav a.activ {
+  background-color: #1F3D0D;
+  border: 2px solid #FFFFFF;
+}
+
+/* meniu orizontal cu linkuri ca butoane, :hover si .activ */
+nav ul {
+  list-style-type: none; /* scoate bulinele listei */
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+nav li {
+  display: inline-block; /* aseaza elementele pe orizontala */
+  margin: 4px 6px;
+}
+
+nav a {
+  display: inline-block;
+  background-color: #66B032;
+  color: #FFFFFF;
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  background-color: #375F1B;
+}
+
+/* evidentiaza linkul paginii curente */
+nav a.activ {
+  background-color: #1F3D0D;
+  border: 2px solid #FFFFFF;
 }
