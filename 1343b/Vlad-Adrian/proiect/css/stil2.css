@@ -1,0 +1,159 @@
+/* Schema Albastru - Varianta V1 */
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #DDE3FD;
+  color: #071147;
+}
+
+/* Culoarea 1: antet */
+#antet {
+  background-color: #183BF0;
+  color: #FFFFFF;
+  padding: 20px;
+  text-align: center;
+}
+
+#antet h1 {
+  margin: 0 0 10px 0;
+}
+
+/* Culoarea 2: meniu */
+nav {
+  background-color: #DDE3FD;
+  padding: 10px 20px;
+}
+
+/* Culoarea 3: continut principal */
+#main {
+  background-color: #798EF6;
+  color: #071147;
+  padding: 20px 30px;
+}
+
+#main h2,
+#main h3 {
+  color: #0A2299;
+}
+
+/* Culoarea 4: footer */
+footer {
+  background-color: #0A2299;
+  color: #FFFFFF;
+  text-align: center;
+  padding: 14px;
+}
+
+/* Butoane si campuri de formular */
+button {
+  background-color: #0A2299;
+  color: #FFFFFF;
+  border: 1px solid #071147;
+  border-radius: 5px;
+  padding: 8px 14px;
+  margin: 4px;
+  font-size: 14px;
+}
+
+button:hover {
+  background-color: #071147;
+}
+
+input {
+  padding: 6px 8px;
+  margin: 4px 8px 4px 2px;
+  border: 1px solid #0A2299;
+  border-radius: 4px;
+}
+
+/* Meniu orizontal cu linkuri ca butoane, :hover si .activ */
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+nav li {
+  display: inline-block;
+  margin: 4px 6px;
+}
+
+nav a {
+  display: inline-block;
+  background-color: #183BF0;
+  color: #FFFFFF;
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  background-color: #0A2299;
+}
+
+/* evidentiaza linkul paginii curente */
+nav a.activ {
+  background-color: #071147;
+  border: 2px solid #FFFFFF;
+}
+
+/* Imagini: chenar 10px in Culoarea 2 */
+img {
+  border: 10px solid #DDE3FD;
+  margin: 10px 0;
+}
+
+/* Imagine animata: 25% latime, 4 pasi dus-intors (1 pas/secunda = 8s total) */
+.animata {
+  display: block;
+  width: 25%;
+  position: relative;
+  animation: oscilatie 8s steps(1, end) infinite;
+}
+
+/* 75% este pozitia maxima (100% - 25% latimea imaginii) */
+@keyframes oscilatie {
+  0%    { left: 0%; }
+  12.5% { left: 18.75%; }
+  25%   { left: 37.5%; }
+  37.5% { left: 56.25%; }
+  50%   { left: 75%; }
+  62.5% { left: 56.25%; }
+  75%   { left: 37.5%; }
+  87.5% { left: 18.75%; }
+  100%  { left: 0%; }
+}
+
+/* Tabele: latime 80%, centrat, chenare contopite, randuri alternante */
+table {
+  width: 80%;
+  margin: 20px auto;
+  border-collapse: collapse;
+  background-color: #FFFFFF;
+  color: #071147;
+}
+
+caption {
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #0A2299;
+}
+
+th, td {
+  border: 1px solid #0A2299;
+  padding: 8px 10px;
+  text-align: left;
+}
+
+th {
+  background-color: #183BF0;
+  color: #FFFFFF;
+}
+
+tr:nth-child(even) {
+  background-color: #DDE3FD;
+}
